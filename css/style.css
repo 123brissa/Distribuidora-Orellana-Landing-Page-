@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root{
+	--color-primary: #fdfdfd;
+	--color-secondary: #000000;
+	--color-gris: #c7c7c5;
+	--menu-hover: #c297ff;
+}
+
+body{
+	font-family: "Poppins", sans-serif;
+	font-size: 16px;
+	color: var(--color-secondary);
+}
+
+header{
+	background-color: var(--color-primary);
+	padding: 20px;
+	margin-left: 20px;
+	margin-right: 20px;
+}
+
+.parrafos_centrados{
+	text-align: center;
+	padding: 50px;
+	text-size: 20px;
+}
+
+#bg_gris{
+	background-color: var(--color-gris);
+	padding: 80px;
+	text-align: center;
+	
+}
+
+.title_padding{
+	padding-bottom: 60px;
+	font-weight:600;
+	text-transform: uppercase;
+}
+
+.capa-about{
+	overflow: hidden;
+}
+
+.capa-revlon{
+	position: absolute;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(215,190,192,0.64);
+	opacity:0;
+	transition: all 0.3s ease-in;
+}
+
+.capa-tecitaly{
+	position: absolute;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(148,92,180,0.64);
+	opacity:0;
+	transition: all 0.3s ease-in;
+}
+
+.capa-alfaparf{
+	position: absolute;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(133,132,134,0.66);
+	opacity:0;
+	transition: all 0.3s ease-in;
+}
+
+.capa-delofil{
+	position: absolute;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(99,90,156,1.00);
+	opacity:0; 
+	transition: all 0.3s ease-in;
+}
+
+.capa-icono{
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	display: grid;
+	align-content: center;
+	text-align: center;
+	opacity:0;
+	transition: all 0.4s ease-in;
+}
+
+.capa-icono i{
+	background-color: var(--color-primary);
+	width: 60px;
+	height: 60px;
+	line-height: 60px;
+	border-radius: 100%;
+	margin: auto;
+}
+
+.capa-about:hover .capa-revlon,
+.capa-about:hover .capa-icono,
+.capa-about:hover .capa-tecitaly,
+.capa-about:hover .capa-alfaparf{
+	opacity:1;
+	transition: all 0.3s ease-in;
+}
+
+.capa-about img{
+	transition: all 0.3s ease-in;
+}
+
+.capa-about:hover img{
+	transform: scale(1.1);
+	transition: all 0.3s ease-in;
+}
+
+.footer-logo{
+	max-width: 220px;
+}
+
+.padding{
+	padding-top: 70px;
+	padding-bottom: 70px;
+	padding-right: 70px;
+	padding-left: 70px;
+}
+
+.footer-texto{
+	font-size: 12px	
+}
+
+.padding-texto{
+	padding-left: 95px
+}
+
+#formulario{
+	background-color: var(--color-gris);
+	text-align: center;
+}
+
+.form-text{
+	padding-top: 25px;
+	font-size: 15px;
+}
+
+
+#mc_embed_signup {
+    background: transparent;
+    clear: left;
+    font: 14px Helvetica, Arial, sans-serif;
+    width: 600px;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+
+.form-row .mc-field-group {
+    flex: 1;
+}
+
+.button-row {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.optionalParent p {
+    display: none !important;
+}
+
+
+.hidden-field {
+    position: absolute;
+    left: -5000px;
+}
+
+@media (max-width: 600px) {
+    .form-row {
+        flex-direction: column;
+    }
+}
+
